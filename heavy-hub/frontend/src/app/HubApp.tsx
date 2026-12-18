@@ -162,6 +162,7 @@ function HubApp() {
       <PortalHeader
         unreadCount={notifications.filter((item) => !item.read).length}
         theme={theme}
+        // toggle du darkmode, on inverse le theme actuel et on le persiste dans le localStorage
         onToggleTheme={() => {
           setTheme((currentTheme) =>
             currentTheme === 'dark' ? 'light' : 'dark'
