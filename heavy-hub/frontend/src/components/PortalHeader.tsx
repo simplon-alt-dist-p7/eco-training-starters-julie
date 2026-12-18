@@ -55,6 +55,7 @@ export default function PortalHeader({
           {unreadCount} non lu(s)
         </span>
 
+        {/* Boutton toggle du darkmode */}
         <button
           type="button"
           className="hub-theme-toggle"
