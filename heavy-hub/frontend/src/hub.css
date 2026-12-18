@@ -1,8 +1,6 @@
 :root {
-  --hub-bg: #eef3f6;
   --hub-hero-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(233, 242, 246, 0.98));
   --hub-surface: rgba(255, 255, 255, 0.94);
-  --hub-surface-strong: #ffffff;
   --hub-text: #20313a;
   --hub-muted: #647883;
   --hub-line: rgba(32, 49, 58, 0.1);
@@ -191,7 +189,7 @@ button {
 .hub-hero-copy {
   border: 1px solid var(--hub-line);
   border-radius: 30px;
-  background: var(--hub-hero-bg, var(--hub-surface));
+  background: var(--hub-hero-bg);
 }
 
 .hub-hero-copy h1,
@@ -214,8 +212,7 @@ button {
 .hub-activity-list,
 .hub-module-list,
 .hub-filter-block,
-.hub-filter-chips,
-.hub-side-stack {
+.hub-filter-chips {
   display: grid;
   gap: 14px;
 }
@@ -447,8 +444,6 @@ button {
 }
 
 @media (max-width: 1120px) {
-  .hub-header,
-  .hub-header-side,
   .hub-hero,
   .hub-summary-grid,
   .hub-card-grid,
@@ -476,9 +471,7 @@ button {
 
 /* Dark theme overrides (applied when `data-theme="dark"` on the document element) */
 :root[data-theme="dark"] {
-  --hub-bg: #071219;
   --hub-surface: rgba(10, 18, 23, 0.75);
-  --hub-surface-strong: #0b1a20;
   --hub-text: #e6f3f5;
   --hub-muted: #9fb3b8;
   --hub-line: rgba(255, 255, 255, 0.06);
